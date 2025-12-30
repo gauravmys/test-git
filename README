@@ -1,0 +1,60 @@
+# Personal Finance Tracker
+
+A web application to help users track their income, expenses, and savings.  
+The app provides interactive charts, reports, and reminders to manage finances effectively.
+
+---
+
+## Table of Contents
+
+- [About](#about)  
+- [Features](#features)  
+- [Installation](#installation)  
+- [Usage](#usage)  
+- [Contributing](#contributing)  
+- [License](#license)  
+- [Contact](#contact)
+
+---
+
+## About
+
+The Personal Finance Tracker is designed to make personal finance management simple and intuitive.  
+Users can log income and expenses, categorize transactions, and visualize their financial trends over time.  
+
+It solves the common problem of overspending and lack of financial awareness by providing actionable insights.
+
+---
+
+## Features
+
+- **Expense & Income Tracking:** Log daily expenses and income with categories.  
+- **Interactive Dashboards:** Visualize spending patterns and trends over time.  
+- **Budgeting:** Set monthly budgets for different categories.  
+- **Notifications & Reminders:** Get alerts for upcoming bills and budget limits.  
+- **Export Reports:** Download financial reports in CSV or PDF format.  
+
+---
+
+## Installation
+
+Follow these steps to get the project running locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/personal-finance-tracker.git
+
+# Navigate into the project directory
+cd personal-finance-tracker
+
+# Backend setup (Python)
+cd backend
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+
+# Frontend setup (React)
+cd ../frontend
+npm install
+npm start
